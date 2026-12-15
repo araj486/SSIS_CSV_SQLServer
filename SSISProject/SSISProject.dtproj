@@ -1,0 +1,14 @@
+<?xml version="1.0" encoding="utf-8"?>
+<Project xmlns="http://schemas.microsoft.com/developer/msbuild/2003">
+  <PropertyGroup>
+    <Name>SSISProject</Name>
+    <ProjectGuid>{5C5C6C6A-45E4-4F71-8F3A-9C9E0A0B1001}</ProjectGuid>
+    <DeploymentModel>Project</DeploymentModel>
+    <TargetServerVersion>SQLServer2022</TargetServerVersion>
+    <ProjectVersion>2</ProjectVersion>
+    <DeploymentType>Project</DeploymentType>
+  </PropertyGroup>
+  <ItemGroup>
+    <Package Include="ImportEmployees.dtsx" />
+  </ItemGroup>
+</Project>

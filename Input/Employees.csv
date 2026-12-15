@@ -1,0 +1,4 @@
+EmployeeID,FirstName,LastName,Email,Department,Salary,JoiningDate
+1001,Aarav,Sharma,aarav.sharma@example.com,IT,85000.00,2023-04-10
+1002,Ananya,Verma,ananya.verma@example.com,Finance,72000.50,2022-11-21
+1003,Rohan,Gupta,rohan.gupta@example.com,HR,65000.00,2024-01-15

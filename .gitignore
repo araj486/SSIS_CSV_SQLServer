@@ -1,0 +1,20 @@
+# Visual Studio
+.vs/
+[Bb]in/
+[Oo]bj/
+*.user
+*.suo
+*.cache
+*.log
+
+# SSIS build/deployment output
+*.ispac
+*.conmgr
+*.dtproj.user
+*.database
+*.deploymentmanifest
+
+# Local settings / secrets
+.env
+*.local.json
+secrets/

@@ -1,0 +1,19 @@
+<?xml version="1.0"?>
+<DTS:Executable xmlns:DTS="www.microsoft.com/SqlServer/Dts"
+ DTS:refId="Package" DTS:CreationName="Microsoft.Package"
+ DTS:Description="CSV to SQL Server import package shell. Add Execute Process Task as documented in README."
+ DTS:DTSID="{8DAB5A45-6C31-4B68-A2E7-7E4E52D5D001}"
+ DTS:ExecutableType="Microsoft.Package"
+ DTS:LastModifiedProductVersion="16.0.0.0"
+ DTS:ObjectName="ImportEmployees"
+ DTS:PackageType="5"
+ DTS:VersionBuild="1"
+ DTS:VersionGUID="{A0B1C2D3-E4F5-4678-9012-3456789ABCDE}">
+ <DTS:Property DTS:Name="PackageFormatVersion">8</DTS:Property>
+ <DTS:Property DTS:Name="ProtectionLevel">0</DTS:Property>
+ <DTS:Property DTS:Name="LocaleID">1033</DTS:Property>
+ <DTS:Variables />
+ <DTS:Executables />
+ <DTS:PrecedenceConstraints />
+ <DTS:EventHandlers />
+</DTS:Executable>
